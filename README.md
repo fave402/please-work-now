@@ -1,68 +1,65 @@
 # please-work-now
 
-## 1. Explain Version Control
+##  Explain Version Control
 
-**Version control** is a system that helps track changes made to files over time.  
-It allows multiple people to work on the same project without losing previous work.
+**Version control** is a system that records changes to a file or set of files over time, so that one can recall specific versions later, collaborate with others and manage code efficiently.
 
-### Why Version Control is Important:
-- Keeps a history of changes
-- Allows you to go back to previous versions
-- Helps teams collaborate easily
-- Prevents files from being overwritten
+**Version control** allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Using a **Version control** also generally means that if you make mistakes or lose files, you can easily recover. 
 
----
 
-## 2. Difference Between Git and GitHub
+
+
+##  Difference Between Git and GitHub
 
 | Git | GitHub |
-|-----|--------|
-| Git is a **version control system** used to track changes in code. | GitHub is a **cloud platform** used to store and manage Git repositories online. |
-| Works locally on your computer. | Works online through the internet. |
-| Handles version tracking and branching. | Adds collaboration tools like pull requests and issues. |
-| Installed on your machine. | Accessed through a web browser. |
+|----------|------------|
+| Git is an open-source version control system used for managing and tracking changes in code. | GitHub is a code hosting platform for version control (like Git) and collaboration. |
+| Tool that tracks code changes.  | Website that stores Git projects and allows collaboration. |
+| Works locally on your computer. | Works as an online software. |
+| Downloaded and Installed on your computer. | Accessed through a web browser by creating an account. |
 
-**Simple explanation:**  
-- **Git** = Tool that tracks code changes  
-- **GitHub** = Website that stores Git projects and allows collaboration  
 
----
 
-## 3. List 3 Other GitHub Alternatives
 
-Some platforms similar to GitHub include:
+##  List 3 Other GitHub Alternatives
 
-1. **GitLab**
-2. **Bitbucket**
-3. **SourceForge**
+Some GitHub alternatives include:
 
-These platforms also allow you to host repositories and collaborate with others.
+* GitLab
+* Bitbucket
+* Gitea
 
----
 
-## 4. Difference Between Git Fetch and Git Pull
+
+
+##  Difference Between Git Fetch and Git Pull
 
 | Git Fetch | Git Pull |
-|-----------|----------|
-| Downloads new changes from the remote repository. | Downloads changes **and merges them** into your current branch. |
-| Does **not** change your working files. | Updates your working files immediately. |
-| Safer because you can review changes first. | Faster but may cause merge conflicts. |
+|-------------|------------|
+| Gets the latest changes from the remote repository. | Gets the latest changes and immediately applies (merges) them into your current branch. |
+| Does not modify your local working files right away. | Updates your local working files immediately. |
+| Safer because it lets you check the changes before merging. | Faster to use, but can sometimes lead to merge conflicts. | 
 
-### Simple explanation:
-- `git fetch` = Get changes but don't apply them yet  
-- `git pull` = Get changes and apply them immediately  
+ 
 
----
 
-## 5. Git Rebase (Simple Explanation)
+##  Explain Git Rebase
 
-**Git rebase** moves your branch to start from the latest version of another branch.  
-It makes your project history cleaner and more organized.
+**Git rebase** moves or reapplies a series of commits made on one branch (for example, develop) onto the top of another branch (for example, master).
 
-### Simple example:
-Instead of merging branches, rebase places your changes **on top of** the latest changes.
 
 ### Command for Git Rebase:
 
-```bash
-git rebase main
+**git rebase** (--continue|--skip|--abort|--quit|--edit-todo|--show-current-patch).
+
+
+
+
+##  Explain Git Cherry-pick
+
+**Git Cherry-pick** allows you to copy a specific commit from one branch and apply it to another branch.
+
+
+### Command for Git Cherry-pick:
+
+**git cherry-pick** (--continue | --skip | --abort | --quit).
