@@ -7,7 +7,7 @@
 **Version control** allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Using a **Version control** also generally means that if you make mistakes or lose files, you can easily recover. 
 
 
-
+---
 
 ##  Difference Between Git and GitHub
 
@@ -19,7 +19,7 @@
 | Downloaded and Installed on your computer. | Accessed through a web browser by creating an account. |
 
 
-
+---
 
 ##  List 3 Other GitHub Alternatives
 
@@ -30,7 +30,7 @@ Some GitHub alternatives include:
 * Gitea
 
 
-
+---
 
 ##  Difference Between Git Fetch and Git Pull
 
@@ -41,7 +41,7 @@ Some GitHub alternatives include:
 | Safer because it lets you check the changes before merging. | Faster to use, but can sometimes lead to merge conflicts. | 
 
  
-
+---
 
 ##  Explain Git Rebase
 
@@ -53,7 +53,7 @@ Some GitHub alternatives include:
 **git rebase** (--continue|--skip|--abort|--quit|--edit-todo|--show-current-patch).
 
 
-
+---
 
 ##  Explain Git Cherry-pick
 
